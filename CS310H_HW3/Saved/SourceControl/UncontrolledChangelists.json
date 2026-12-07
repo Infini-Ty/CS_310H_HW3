@@ -1,0 +1,28 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/my_grabbable.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/XRFramework/Levels/L_XRTemplate_BuiltData.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/XRFramework/Levels/L_XRTemplate.umap",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Maps/VR_Map_0.umap",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/BP_VR-Target.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/HW_2/BP_Target.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/HW_2/Blueprints/BP_Target.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/BP_Target.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/XRFramework/Blueprints/BP_Pistol.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/VR_Pistol_AmmoCount.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/IA_Button_Press_R.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/IMC_Reload.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/XRFramework/Input/IMC_Weapon_Right.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/XRFramework/Input/IMC_Weapon_Left.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/IMC_Reload_Pistol.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/My_Blueprints/IA_VRpistol_Reload.uasset",
+				"C:/Users/ananto/Documents/Unreal Projects/CS_310H_HW3/CS310H_HW3/Content/My_Blueprints/HW_2/UI.uasset"
+			]
+		}
+	]
+}
